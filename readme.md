@@ -4,6 +4,12 @@ WP Login & Access Manager is a WordPress plugin that allows administrators to cu
 
 ---
 
+## Why this plugin exists
+
+This plugin was built to demonstrate secure WordPress authentication handling,
+role-based access control, and admin settings management following WordPress
+coding standards and best practices.
+
 ##  Features
 
 - Custom message on the WordPress login page
